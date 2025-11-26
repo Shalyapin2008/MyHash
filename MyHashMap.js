@@ -62,10 +62,8 @@ class myHashMap {
         else{
             this.#recursiveRemove(this.map[ind], key);
         }
-        
-        
-        
     }
+    //Внутренний процесс рекурсивного удаления элемента
     #recursiveRemove(currentNode, key){
         if(currentNode === null) return null;
 
@@ -80,7 +78,6 @@ class myHashMap {
             return true
                         
         }
-
         return this.#recursiveRemove(currentNode.nextNode, key);
     }
     //Проверка наличия ключа в хэш-таблице
